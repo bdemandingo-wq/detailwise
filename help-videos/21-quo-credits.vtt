@@ -1,0 +1,98 @@
+WEBVTT
+
+1
+00:00:03.500 --> 00:00:08.010
+This guide shows how to add prepaid credits for automated texts on Quo.
+
+2
+00:00:08.010 --> 00:00:11.180
+The Quo billing steps are labeled illustrations.
+
+3
+00:00:11.180 --> 00:00:13.870
+No credits are added or spent here.
+
+4
+00:00:13.870 --> 00:00:17.590
+Texts you send by hand in the Quo app, in the US and Canada,
+
+5
+00:00:17.590 --> 00:00:19.640
+are included in the subscription.
+
+6
+00:00:19.640 --> 00:00:24.600
+Texts through the Quo API or an integration use prepaid credits.
+
+7
+00:00:24.600 --> 00:00:28.293
+International calls and texts also use credits.
+
+8
+00:00:28.293 --> 00:00:31.293
+Those automated texts cost one cent per segment,
+
+9
+00:00:31.293 --> 00:00:34.253
+from the prepaid Voice and messaging balance.
+
+10
+00:00:34.253 --> 00:00:36.893
+A segment is 160 characters,
+
+11
+00:00:36.893 --> 00:00:40.562
+or 70 with emoji or special characters.
+
+12
+00:00:40.562 --> 00:00:43.465
+Sign in as the workspace owner or admin.
+
+13
+00:00:43.465 --> 00:00:46.155
+Open Settings, then Plan and billing.
+
+14
+00:00:46.155 --> 00:00:48.781
+Scroll to Voice and messaging balance.
+
+15
+00:00:48.781 --> 00:00:51.081
+Tap Add funds and choose the amount.
+
+16
+00:00:51.081 --> 00:00:53.541
+Do not buy credits for this recording.
+
+17
+00:00:53.541 --> 00:00:55.676
+Auto-recharge is optional.
+
+18
+00:00:55.676 --> 00:00:57.216
+If the balance runs out,
+
+19
+00:00:57.216 --> 00:01:02.186
+API and integration texts fail because there are not enough prepaid credits.
+
+20
+00:01:02.186 --> 00:01:04.681
+Texts from the Quo app still work.
+
+21
+00:01:04.681 --> 00:01:08.431
+In DetailWise, open Settings, then Connections.
+
+22
+00:01:08.431 --> 00:01:09.871
+Under Quo texting,
+
+23
+00:01:09.871 --> 00:01:14.221
+the Prepaid credits for automated texts box says where to add funds.
+
+24
+00:01:14.221 --> 00:01:19.232
+Once Quo is connected, texts DetailWise sends use these credits.
+

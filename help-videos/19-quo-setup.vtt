@@ -1,0 +1,266 @@
+WEBVTT
+
+1
+00:00:03.500 --> 00:00:07.250
+This guide shows how to set up Quo, formerly OpenPhone,
+
+2
+00:00:07.250 --> 00:00:09.480
+and connect it to DetailWise.
+
+3
+00:00:09.480 --> 00:00:12.830
+The Quo website steps are labeled illustrations.
+
+4
+00:00:12.830 --> 00:00:16.899
+The DetailWise steps use the example connection flow.
+
+5
+00:00:16.899 --> 00:00:19.879
+Open the Quo sign-up page at my.quo.com/signup.
+
+6
+00:00:19.879 --> 00:00:23.728
+Continue with email, Google, or Apple.
+
+7
+00:00:23.728 --> 00:00:27.508
+If you sign up with email, enter your email, tap Continue,
+
+8
+00:00:27.508 --> 00:00:30.642
+and type the 6-digit code Quo emails you.
+
+9
+00:00:30.642 --> 00:00:32.202
+Enter your first and last name,
+
+10
+00:00:32.202 --> 00:00:35.295
+and say whether this is for a team or just you.
+
+11
+00:00:35.295 --> 00:00:38.435
+Verify a real mobile number with the code Quo sends.
+
+12
+00:00:38.435 --> 00:00:41.846
+Landlines and virtual numbers do not work.
+
+13
+00:00:41.846 --> 00:00:44.696
+Choose a new number, or port an existing one.
+
+14
+00:00:44.696 --> 00:00:48.184
+While a port finishes, Quo gives you a temporary number.
+
+15
+00:00:48.184 --> 00:00:50.414
+Pick a plan, then enter a card.
+
+16
+00:00:50.414 --> 00:00:55.226
+Quo places a temporary one dollar hold and removes it within a few days.
+
+17
+00:00:55.226 --> 00:00:57.796
+Verify your identity through Stripe.
+
+18
+00:00:57.796 --> 00:01:00.756
+Owners use Learn more on the verification banner.
+
+19
+00:01:00.756 --> 00:01:03.776
+You need a government photo ID and a camera.
+
+20
+00:01:03.776 --> 00:01:06.663
+Unverified workspaces have limits.
+
+21
+00:01:06.663 --> 00:01:11.133
+For US texting registration, open Settings, then Trust center,
+
+22
+00:01:11.133 --> 00:01:12.851
+and tap Register now.
+
+23
+00:01:12.851 --> 00:01:14.361
+If you have an EIN,
+
+24
+00:01:14.361 --> 00:01:18.031
+enter the legal business name exactly as on your tax documents,
+
+25
+00:01:18.031 --> 00:01:21.581
+plus the business type, EIN, address, industry,
+
+26
+00:01:21.581 --> 00:01:26.101
+and a website or official Facebook, Yelp, or Instagram page.
+
+27
+00:01:26.101 --> 00:01:30.121
+If you are a sole proprietor without an EIN, enter your name,
+
+28
+00:01:30.121 --> 00:01:32.961
+your business name if you have one, your email,
+
+29
+00:01:32.961 --> 00:01:35.531
+a working mobile that is not the Quo number,
+
+30
+00:01:35.531 --> 00:01:38.391
+and a US or Canadian address.
+
+31
+00:01:38.391 --> 00:01:41.421
+Add a contact person and the kinds of texts you send,
+
+32
+00:01:41.421 --> 00:01:45.891
+confirm there is no prohibited content, review the fees, and submit.
+
+33
+00:01:45.891 --> 00:01:50.131
+The Carrier Registry charges 19 dollars and 50 cents once,
+
+34
+00:01:50.131 --> 00:01:52.324
+plus a small monthly fee.
+
+35
+00:01:52.324 --> 00:01:57.094
+Approval usually takes 24 to 48 hours, sometimes longer.
+
+36
+00:01:57.094 --> 00:02:00.184
+US texting does not start until you are approved.
+
+37
+00:02:00.184 --> 00:02:04.209
+If it is rejected, fix the details and submit again.
+
+38
+00:02:04.209 --> 00:02:06.939
+Automated texts need an active subscription,
+
+39
+00:02:06.939 --> 00:02:09.519
+and you must be an owner or admin.
+
+40
+00:02:09.519 --> 00:02:14.529
+Open Workspace Settings, then API, and generate an API key.
+
+41
+00:02:14.529 --> 00:02:16.221
+Never show the key.
+
+42
+00:02:16.221 --> 00:02:19.151
+Prepaid credits are added in Quo under Settings,
+
+43
+00:02:19.151 --> 00:02:22.831
+then Plan and billing, then Voice and messaging balance,
+
+44
+00:02:22.831 --> 00:02:24.171
+then Add funds.
+
+45
+00:02:24.171 --> 00:02:26.954
+The prepaid credits guide covers that.
+
+46
+00:02:26.954 --> 00:02:30.624
+In DetailWise, open Settings, then Connections.
+
+47
+00:02:30.624 --> 00:02:33.924
+The preview labels this page Example connection flow.
+
+48
+00:02:33.924 --> 00:02:37.196
+Nothing here is sent or connected for real.
+
+49
+00:02:37.196 --> 00:02:41.606
+Under Quo texting, paste the API key and tap Check and continue.
+
+50
+00:02:41.606 --> 00:02:44.216
+In the preview, tap Use example key.
+
+51
+00:02:44.216 --> 00:02:47.971
+The example key is example-quo-key, shown masked.
+
+52
+00:02:47.971 --> 00:02:50.571
+Choose the number DetailWise texts from.
+
+53
+00:02:50.571 --> 00:02:58.851
+The examples are 5 6 1, 5 5 5, 0 1 0 0, Main line, or 5 6 1,
+
+54
+00:02:58.851 --> 00:03:01.651
+5 5 5, 0 1 4 2, Shop line.
+
+55
+00:03:01.651 --> 00:03:03.653
+Then tap Use this number.
+
+56
+00:03:03.653 --> 00:03:07.346
+The status shows Connected, and Texting from shows the number.
+
+57
+00:03:07.346 --> 00:03:09.426
+Tap Check connection to verify.
+
+58
+00:03:09.426 --> 00:03:11.516
+Change key swaps the key.
+
+59
+00:03:11.516 --> 00:03:13.106
+Disconnect removes it,
+
+60
+00:03:13.106 --> 00:03:16.457
+and texts then go back to the phone's own texting app.
+
+61
+00:03:16.457 --> 00:03:20.697
+The Prepaid credits for automated texts box says where to add funds,
+
+62
+00:03:20.697 --> 00:03:24.331
+with links to the prepaid credits guide and Quo billing.
+
+63
+00:03:24.331 --> 00:03:27.731
+Only the shop owner can see or change Connections.
+
+64
+00:03:27.731 --> 00:03:30.381
+Never show a real API key.
+
+65
+00:03:30.381 --> 00:03:34.211
+Messages can show that the example Quo connection is working.
+
+66
+00:03:34.211 --> 00:03:37.112
+This preview does not send a real text.
+

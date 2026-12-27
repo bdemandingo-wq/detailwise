@@ -1,0 +1,94 @@
+WEBVTT
+
+1
+00:00:03.500 --> 00:00:06.340
+Settings holds your shop details, hours,
+
+2
+00:00:06.340 --> 00:00:08.600
+automatic texts and online booking.
+
+3
+00:00:08.600 --> 00:00:11.182
+This video uses example data.
+
+4
+00:00:11.182 --> 00:00:13.772
+Under Your shop, change the shop name, phone,
+
+5
+00:00:13.772 --> 00:00:15.003
+and where you work.
+
+6
+00:00:15.003 --> 00:00:19.655
+Under Hours, tick the days you work and set opening and closing times.
+
+7
+00:00:19.655 --> 00:00:23.065
+Under Automatic texts, turn each one on or off:
+
+8
+00:00:23.065 --> 00:00:26.315
+Booking confirmed, Day-before reminder, On our way,
+
+9
+00:00:26.315 --> 00:00:28.745
+and Job done with a review request.
+
+10
+00:00:28.745 --> 00:00:32.645
+Texting isn't connected yet, so automatic texts don't go out.
+
+11
+00:00:32.645 --> 00:00:35.745
+Until it is, your own phone does the texting.
+
+12
+00:00:35.745 --> 00:00:37.235
+Under Online booking,
+
+13
+00:00:37.235 --> 00:00:41.895
+set the Deposit percent and the Time between jobs for driving and setup.
+
+14
+00:00:41.895 --> 00:00:45.112
+Deposits start once card payments are connected.
+
+15
+00:00:45.112 --> 00:00:48.762
+Tap Copy quote page link to copy your booking page link.
+
+16
+00:00:48.762 --> 00:00:51.471
+Tap Your plan to see the plans and billing.
+
+17
+00:00:51.471 --> 00:00:53.961
+In the preview you can run setup again from here,
+
+18
+00:00:53.961 --> 00:00:55.633
+under Online booking.
+
+19
+00:00:55.633 --> 00:00:59.563
+Open Connections to see Quo texting and Stripe card payments.
+
+20
+00:00:59.563 --> 00:01:02.243
+Only the shop owner can see this page.
+
+21
+00:01:02.243 --> 00:01:05.385
+The preview labels it Example connection flow.
+
+22
+00:01:05.385 --> 00:01:09.775
+Quo texting and Stripe card payments each show whether they are connected.
+
+23
+00:01:09.775 --> 00:01:12.491
+The setup guides cover connecting them.
+

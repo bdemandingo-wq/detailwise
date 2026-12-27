@@ -1,0 +1,74 @@
+WEBVTT
+
+1
+00:00:03.500 --> 00:00:07.200
+To bring your customer list over from a spreadsheet or your old app,
+
+2
+00:00:07.200 --> 00:00:09.774
+open Customers and tap Import.
+
+3
+00:00:09.774 --> 00:00:13.374
+Export a CSV file from your old app or spreadsheet.
+
+4
+00:00:13.374 --> 00:00:15.899
+The first row should be the column names.
+
+5
+00:00:15.899 --> 00:00:18.119
+Tap Choose a file and pick the CSV,
+
+6
+00:00:18.119 --> 00:00:20.479
+or paste the rows into the box.
+
+7
+00:00:20.479 --> 00:00:23.495
+To see how it works, tap Try an example.
+
+8
+00:00:23.495 --> 00:00:25.035
+Under Match the columns,
+
+9
+00:00:25.035 --> 00:00:27.575
+check that each column is matched to the right thing,
+
+10
+00:00:27.575 --> 00:00:32.695
+such as Name, Phone, Email, Address, Year, Make, Model or Size.
+
+11
+00:00:32.695 --> 00:00:35.167
+Set any column you don't need to skip.
+
+12
+00:00:35.167 --> 00:00:36.387
+Check the preview.
+
+13
+00:00:36.387 --> 00:00:38.467
+It says how many rows are ready,
+
+14
+00:00:38.467 --> 00:00:43.361
+and rows missing a name or a 10-digit phone are highlighted and left out.
+
+15
+00:00:43.361 --> 00:00:45.111
+Tap Import customers.
+
+16
+00:00:45.111 --> 00:00:47.231
+Phone numbers you already have are skipped,
+
+17
+00:00:47.231 --> 00:00:49.187
+so it's safe to run twice.
+
+18
+00:00:49.187 --> 00:00:52.709
+You'll see how many were added and how many were already there.
+
